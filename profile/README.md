@@ -13,7 +13,7 @@ Systems engineer and software architect behind **Al-Haq Studio** and the **Al-Ha
   - *Tech:* `Kotlin` • `Accessibility API` • `Reels Blocker` • `NIST P-256`
 - **Platen: 3D Typewriter** — Sovereign 3D mechanical typewriter simulator with spatial procedural Web Audio synthesis and zero-width cryptographic steganography.
   - *Tech:* `Three.js r185` • `Web Audio API` • `Authorship Proof` • `PWA`
-- **AmniSpace Focus Launcher** — Minimalist proof-of-work Android focus launcher requiring task completion proof before unlocking distracting applications.
+- **AmniQuest Focus Launcher** — Minimalist proof-of-work Android focus launcher requiring task completion proof before unlocking distracting applications.
   - *Tech:* `Android 8.0+` • `Jetpack Compose` • `Zero Telemetry`
 - **AmniBlur Web Extension** — Real-time on-device AI visual content moderation extension using local TensorFlow.js to automatically mask explicit content.
   - *Tech:* `TensorFlow.js` • `WebGL / WASM` • `Manifest V3`
