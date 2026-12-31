@@ -63,5 +63,5 @@ If you find my projects or contributions helpful, you can support my work throug
 ### Connect & Links
 
 - **Website:** [alhaq.uk](https://alhaq.uk)
-- **Initiative:** [alhaq-initiative.org](https://alhaq-initiative.org)
+- **The Initiative:** [alha.uk/initiative](https://alhaq.uk/initiative)
 - **GitHub:** [@habibmukhlis](https://github.com/habibmukhlis)
